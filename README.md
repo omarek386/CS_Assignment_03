@@ -137,11 +137,21 @@ dotnet run --project PrimeNumbersDetection/PrimeNumbersDetection.csproj
 dotnet run --project testSystem/testSystem.csproj
 ```
 
+### 4. Run Unit Tests
+
+```bash
+dotnet test Assignment_03.slnx
+```
+
+> Runs the xUnit suite in [`tests/Assignment_03.Tests/`](tests/Assignment_03.Tests/Assignment_03.Tests.csproj) against the unmodified application projects (72 tests total: 70 passing, 2 intentionally failing tests documenting confirmed defects in `testSystem/classes/Test.cs`; see [`docs/deep-review.md`](docs/deep-review.md)).
+
 ---
 
 ## Code Review Notes
 
 > **Note:** The observations below are factual code-review notes and **non-breaking suggestions** based strictly on inspecting the current source files and `dotnet build` output. No source code has been modified in this documentation update.
+>
+> For the full file-by-file correctness, edge-case, complexity, error-handling, and prioritized fix analysis, see **[`docs/deep-review.md`](docs/deep-review.md)**.
 
 ### Strengths
 - **Clean multi-project organization:** Each assignment exercise is cleanly isolated into its own `.csproj` under `Assignment_03.slnx` with zero unnecessary dependencies.
