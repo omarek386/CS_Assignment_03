@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner (Brand Palette: Navy #21384A · Blue #396685 · Teal #79ADAD) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,55:396685,100:79ADAD&height=210&section=header&text=CS%20Assignment%2003&fontSize=46&fontColor=F0F6FC&fontAlignY=38&desc=C%23%20%26%20.NET%2010%20Interactive%20Console%20Applications&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="CS Assignment 03 Header" />
+<img src="assets/readme-header.svg" width="100%" alt="CS Assignment 03 Header" />
 
 <br />
 
@@ -186,6 +186,6 @@ dotnet run --project testSystem/testSystem.csproj
 <br />
 
 <!-- Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:79ADAD,45:396685,100:21384A&height=120&section=footer" width="100%" alt="CS Assignment 03 Footer" />
+<img src="assets/readme-footer.svg" width="100%" alt="CS Assignment 03 Footer" />
 
 </div>

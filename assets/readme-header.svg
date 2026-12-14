@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" role="img" aria-labelledby="title description">
+  <title id="title">CS Assignment 03</title>
+  <desc id="description">C# and .NET 10 Interactive Console Applications</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#21384A"/>
+      <stop offset="0.55" stop-color="#396685"/>
+      <stop offset="1" stop-color="#79ADAD"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="210" fill="url(#background)"/>
+  <path d="M0 176 C220 145 390 202 600 176 C810 150 980 196 1200 166 L1200 210 L0 210 Z" fill="#F0F6FC" fill-opacity="0.16"/>
+  <text x="600" y="105" text-anchor="middle" fill="#F0F6FC" font-family="Segoe UI, Arial, sans-serif" font-size="46" font-weight="700">CS Assignment 03</text>
+  <text x="600" y="146" text-anchor="middle" fill="#F0F6FC" font-family="Segoe UI, Arial, sans-serif" font-size="17">C# &amp; .NET 10 Interactive Console Applications</text>
+</svg>

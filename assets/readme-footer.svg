@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-labelledby="title">
+  <title id="title">CS Assignment 03 footer</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#79ADAD"/>
+      <stop offset="0.45" stop-color="#396685"/>
+      <stop offset="1" stop-color="#21384A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="120" fill="url(#background)"/>
+  <path d="M0 30 C220 62 390 5 600 32 C810 58 980 12 1200 38 L1200 0 L0 0 Z" fill="#F0F6FC" fill-opacity="0.14"/>
+</svg>
