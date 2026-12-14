@@ -2,4 +2,5 @@
   <Project Path="FizzBuzzGame/FizzBuzzGame.csproj" />
   <Project Path="PrimeNumbersDetection/PrimeNumbersDetection.csproj" />
   <Project Path="testSystem/testSystem.csproj" />
+  <Project Path="tests/Assignment_03.Tests/Assignment_03.Tests.csproj" />
 </Solution>
